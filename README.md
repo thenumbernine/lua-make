@@ -1,6 +1,6 @@
-## Yes, *another* Build System.
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+## Yes, *another* Build System.
 
 First I made a decent Makefile system.
 I got it working on OSX, Linux, MinGW ... all but MSVC.
